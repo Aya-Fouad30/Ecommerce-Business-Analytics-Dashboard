@@ -57,7 +57,7 @@ This project presents an Excel-based Business Analytics Dashboard developed usin
 
 ### Website Analytics
 
-![Website Analytics](Dashboard/Website_Analytics.png)
+![Website Analytics](Dashboard/Website_Analytics.jpeg)
 
 ---
 
