@@ -75,4 +75,4 @@ https://www.kaggle.com/datasets/mustafakeser4/looker-ecommerce-bigquery-dataset/
 Download the complete Excel workbook here:
 
 **Google Drive:**  
-*(Add your Google Drive link here)*
+https://drive.google.com/drive/folders/1nC5OZocfuobwOMVi-r462w0TWA3MQg2t?usp=drive_link
