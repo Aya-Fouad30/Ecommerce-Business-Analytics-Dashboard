@@ -41,19 +41,19 @@ This project presents an Excel-based Business Analytics Dashboard developed usin
 
 ### Executive Overview
 
-![Executive Overview](Dashboard/Executive_Overview.png)
+![Executive Overview](Dashboard/Executive_Overview.jpeg)
 
 ### Sales Analysis
 
-![Sales Analysis](Dashboard/Sales_Analysis.png)
+![Sales Analysis](Dashboard/Sales_Analysis.jpeg)
 
 ### Customer Analysis
 
-![Customer Analysis](Dashboard/Customer_Analysis.png)
+![Customer Analysis](Dashboard/Customer_Analysis.jpeg)
 
 ### Inventory & Distribution
 
-![Inventory & Distribution](Dashboard/Inventory_Distribution.)
+![Inventory & Distribution](Dashboard/Inventory_Distribution.jpeg)
 
 ### Website Analytics
 
